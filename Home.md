@@ -1,7 +1,7 @@
 ## [Build Instructions](Build_Instructions)
 ## [Repositiories_Overview](Repositiories_Overview)
 ## [File Structure](File_Structure)
-## [Configuration Files](Configuration Files) (package.json, tsconfig.json)
+## [Configuration Files](Configuration_Files) (package.json, tsconfig.json)
 ## [Mongo](Mongo)
 ## [Database](Database)
 ## [Docker](Docker)
